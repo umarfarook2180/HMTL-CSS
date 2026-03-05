@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="TechNova Solutions" />
+  <meta name="description" content="TechNova Employee Directory — find colleagues across departments and locations." />
+  <title>TechNova Employee Directory</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- Top Navigation (fixed) -->
+  <nav class="topbar" role="navigation" aria-label="Global">
+    <div class="topbar__inner">
+      <div class="brand">
+        <span class="brand__mark" aria-hidden="true">TN</span>
+        <span class="brand__text">TechNova Directory</span>
+      </div>
+
+      <!-- Sidebar toggle (CSS-only for mobile) -->
+      <input type="checkbox" id="toggle-filters" class="visually-hidden" aria-hidden="true" />
+      <label for="toggle-filters" class="btn btn--ghost btn--sm topbar__toggle" aria-controls="filters"
+        aria-label="Show or hide filters">☰ Filters</label>
+    </div>
+  </nav>
+
+  <div class="layout">
+    <!-- Sidebar Filters (mocked) -->
+    <aside id="filters" class="sidebar" aria-label="Employee filters">
+      <form class="filter-form" aria-describedby="filter-help">
+        <fieldset>
+          <legend class="sidebar__title">Find a colleague</legend>
+          <p id="filter-help" class="visually-hidden">Use the fields below to refine the employee directory (demo only).
+          </p>
+
+          <div class="form-row">
+            <label for="q">Search</label>
+            <input id="q" name="q" type="search" placeholder="Name, skill, keyword" />
+          </div>
+
+          <div class="form-row">
+            <label for="dept">Department</label>
+            <select id="dept" name="dept">
+              <option value="">All departments</option>
+              <option>Engineering</option>
+              <option>Design</option>
+              <option>Data</option>
+              <option>QA</option>
+              <option>HR</option>
+              <option>Sales</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="loc">Location</label>
+            <select id="loc" name="loc">
+              <option value="">All locations</option>
+              <option>Seattle, USA</option>
+              <option>Noida, India</option>
+              <option>Berlin, Germany</option>
+              <option>Tokyo, Japan</option>
+              <option>Toronto, Canada</option>
+              <option>Dubai, UAE</option>
+              <option>Singapore</option>
+            </select>
+          </div>
+
+          <fieldset class="form-row" aria-label="Roles">
+            <legend class="form-legend">Roles</legend>
+            <label class="check"><input type="checkbox" name="role" value="Manager" /> Manager</label>
+            <label class="check"><input type="checkbox" name="role" value="Developer" /> Developer</label>
+            <label class="check"><input type="checkbox" name="role" value="QA" /> QA</label>
+            <label class="check"><input type="checkbox" name="role" value="Designer" /> Designer</label>
+          </fieldset>
+
+          <div class="actions">
+            <button type="reset" class="btn btn--ghost">Reset Filters</button>
+          </div>
+
+          <!-- Bonus: API simulation (placeholder JSON) -->
+          <script type="application/json" id="employees-json">{
+            "note": "Static prototype — this JSON simulates future API data."
+          }</script>
+        </fieldset>
+      </form>
+    </aside>
+
+    <!-- Main content -->
+    <main id="main" role="main" tabindex="-1">
+      <section aria-labelledby="directory-heading">
+        <h1 id="directory-heading" class="visually-hidden">TechNova Employee Directory</h1>
+
+        <!-- Grid of cards -->
+        <div class="grid" role="list" aria-label="Employees">
+          <!-- Card 1 -->
+          <article class="card" role="listitem">
+            <figure class="card__media">
+              <img class="avatar" src="assets/alice-johnson.jpg" alt="Portrait of Alice Johnson" />
+            </figure>
+            <div class="card__body">
+              <h2 class="card__title">Alice Johnson</h2>
+              <p class="card__meta"><span class="badge">Engineering</span><span class="dot"
+                  aria-hidden="true">•</span><span>Seattle, USA</span></p>
+              <p class="card__tagline">Frontend Engineer • React & Accessibility</p>
+              <div class="card__actions">
+                <a class="btn btn--primary btn--icon" href="mailto:alice.johnson@technova.example"
+                  aria-label="Email Alice Johnson">✉️ Email</a>
+                <a class="btn btn--ghost btn--icon" href="#" aria-label="LinkedIn profile of Alice Johnson">in</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card" role="listitem">
+            <figure class="card__media">
+              <img class="avatar" src="assets/brian-lee.jpg" alt="Portrait of Brian Lee" />
+            </figure>
+            <div class="card__body">
+              <h2 class="card__title">Brian Lee</h2>
+              <p class="card__meta"><span class="badge">Data</span><span class="dot"
+                  aria-hidden="true">•</span><span>Toronto, Canada</span></p>
+              <p class="card__tagline">Data Scientist • NLP & Analytics</p>
+              <div class="card__actions">
+                <a class="btn btn--primary btn--icon" href="mailto:brian.lee@technova.example"
+                  aria-label="Email Brian Lee">✉️ Email</a>
+                <a class="btn btn--ghost btn--icon" href="#" aria-label="LinkedIn profile of Brian Lee">in</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card" role="listitem">
+            <figure class="card__media">
+              <img class="avatar" src="assets/chitra-menon.jpg" alt="Portrait of Chitra Menon" />
+            </figure>
+            <div class="card__body">
+              <h2 class="card__title">Chitra Menon</h2>
+              <p class="card__meta"><span class="badge">QA</span><span class="dot"
+                  aria-hidden="true">•</span><span>Noida, India</span></p>
+              <p class="card__tagline">QA Engineer • Automation & Quality</p>
+              <div class="card__actions">
+                <a class="btn btn--primary btn--icon" href="mailto:chitra.menon@technova.example"
+                  aria-label="Email Chitra Menon">✉️ Email</a>
+                <a class="btn btn--ghost btn--icon" href="#" aria-label="LinkedIn profile of Chitra Menon">in</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="card" role="listitem">
+            <figure class="card__media">
+              <img class="avatar" src="assets/daniel-garcia.jpg" alt="Portrait of Daniel Garcia" />
+            </figure>
+            <div class="card__body">
+              <h2 class="card__title">Daniel Garcia</h2>
+              <p class="card__meta"><span class="badge">Engineering</span><span class="dot"
+                  aria-hidden="true">•</span><span>Berlin, Germany</span></p>
+              <p class="card__tagline">Backend Engineer • APIs & Security</p>
+              <div class="card__actions">
+                <a class="btn btn--primary btn--icon" href="mailto:daniel.garcia@technova.example"
+                  aria-label="Email Daniel Garcia">✉️ Email</a>
+                <a class="btn btn--ghost btn--icon" href="#" aria-label="LinkedIn profile of Daniel Garcia">in</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="card" role="listitem">
+            <figure class="card__media">
+              <img class="avatar" src="assets/emma-thompson.jpg" alt="Portrait of Emma Thompson" />
+            </figure>
+            <div class="card__body">
+              <h2 class="card__title">Emma Thompson</h2>
+              <p class="card__meta"><span class="badge">Design</span><span class="dot"
+                  aria-hidden="true">•</span><span>Seattle, USA</span></p>
+              <p class="card__tagline">Product Designer • Systems & UX</p>
+              <div class="card__actions">
+                <a class="btn btn--primary btn--icon" href="mailto:emma.thompson@technova.example"
+                  aria-label="Email Emma Thompson">✉️ Email</a>
+                <a class="btn btn--ghost btn--icon" href="#" aria-label="LinkedIn profile of Emma Thompson">in</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="card" role="listitem">
+            <figure class="card__media">
+              <img class="avatar" src="assets/farid-khan.jpg" alt="Portrait of Farid Khan" />
+            </figure>
+            <div class="card__body">
+              <h2 class="card__title">Farid Khan</h2>
+              <p class="card__meta"><span class="badge">Sales</span><span class="dot"
+                  aria-hidden="true">•</span><span>Dubai, UAE</span></p>
+              <p class="card__tagline">Account Executive • Enterprise & Cloud</p>
+              <div class="card__actions">
+                <a class="btn btn--primary btn--icon" href="mailto:farid.khan@technova.example"
+                  aria-label="Email Farid Khan">✉️ Email</a>
+                <a class="btn btn--ghost btn--icon" href="#" aria-label="LinkedIn profile of Farid Khan">in</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 7 -->
+          <article class="card" role="listitem">
+            <figure class="card__media">
+              <img class="avatar" src="assets/helen-wu.jpg" alt="Portrait of Helen Wu" />
+            </figure>
+            <div class="card__body">
+              <h2 class="card__title">Helen Wu</h2>
+              <p class="card__meta"><span class="badge">HR</span><span class="dot"
+                  aria-hidden="true">•</span><span>Singapore</span></p>
+              <p class="card__tagline">People Ops • Culture & Growth</p>
+              <div class="card__actions">
+                <a class="btn btn--primary btn--icon" href="mailto:helen.wu@technova.example"
+                  aria-label="Email Helen Wu">✉️ Email</a>
+                <a class="btn btn--ghost btn--icon" href="#" aria-label="LinkedIn profile of Helen Wu">in</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 8 -->
+          <article class="card" role="listitem">
+            <figure class="card__media">
+              <img class="avatar" src="assets/yuki-tanaka.jpg" alt="Portrait of Yuki Tanaka" />
+            </figure>
+            <div class="card__body">
+              <h2 class="card__title">Yuki Tanaka</h2>
+              <p class="card__meta"><span class="badge">Engineering</span><span class="dot"
+                  aria-hidden="true">•</span><span>Tokyo, Japan</span></p>
+              <p class="card__tagline">SRE • Reliability & Tooling</p>
+              <div class="card__actions">
+                <a class="btn btn--primary btn--icon" href="mailto:yuki.tanaka@technova.example"
+                  aria-label="Email Yuki Tanaka">✉️ Email</a>
+                <a class="btn btn--ghost btn--icon" href="#" aria-label="LinkedIn profile of Yuki Tanaka">in</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="footer" role="contentinfo">
+    <p>© 2026 TechNova Solutions • <a href="#">Contact HR</a> • <a href="#">Privacy</a></p>
+  </footer>
+</body>
+
+</html>

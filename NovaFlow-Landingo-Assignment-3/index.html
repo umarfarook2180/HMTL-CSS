@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="author" content="TechNova Solutions" />
+  <meta name="description" content="NovaFlow — intelligent automation for enterprise teams." />
+  <title>NovaFlow — Intelligent Automation for Enterprise</title>
+  <link rel="icon" href="assets/favicon.svg" />
+  <link rel="preload" href="assets/logo.svg" as="image" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="theme-light">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="NovaFlow home">
+        <img class="brand-mark" src="assets/logo.svg" alt="NovaFlow logo" />
+        <span class="brand-text">NovaFlow</span>
+      </a>
+      <!-- Theme toggle (CSS‑only) -->
+      <input type="checkbox" id="themeToggle" class="visually-hidden" aria-hidden="true" />
+      <label for="themeToggle" class="toggle theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">
+        <span aria-hidden="true">🌙</span>
+      </label>
+      <input type="checkbox" id="navToggle" class="visually-hidden" aria-hidden="true" />
+      <label for="navToggle" class="toggle nav-toggle" aria-label="Open menu" title="Open menu">☰</label>
+
+      <nav class="site-nav" role="navigation" aria-label="Primary">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#testimonials">Stories</a></li>
+          <li><a href="#cta">Get Started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1 id="hero-title">Automate. Orchestrate. Scale with NovaFlow.</h1>
+          <p class="lead">An intelligent automation platform that helps enterprise teams ship faster, reduce toil, and
+            stay secure.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#cta">Start Free Trial</a>
+            <a class="btn btn-ghost" href="#features">See Features</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="assets/hero-product-mockup.svg" alt="NovaFlow workflow builder preview" />
+        </figure>
+      </div>
+    </section>
+
+    <section id="features" class="features" aria-labelledby="features-title">
+      <div class="container">
+        <h2 id="features-title" class="section-title">Core Features</h2>
+        <div class="feature-grid">
+          <article class="feature">
+            <img class="feature-icon" src="assets/feature-automation.svg" alt="Automation icon" />
+            <h3>Workflow Automation</h3>
+            <p>Drag‑and‑drop builders, reusable steps, and event triggers to automate anything.</p>
+          </article>
+          <article class="feature">
+            <img class="feature-icon" src="assets/feature-integrations.svg" alt="Integrations icon" />
+            <h3>500+ Integrations</h3>
+            <p>Connect CI/CD, ITSM, identity, and data tools with first‑class connectors.</p>
+          </article>
+          <article class="feature">
+            <img class="feature-icon" src="assets/feature-security.svg" alt="Security icon" />
+            <h3>Enterprise‑grade Security</h3>
+            <p>SSO, SCIM, audit logs, RBAC, and secrets management built‑in.</p>
+          </article>
+          <article class="feature">
+            <img class="feature-icon" src="assets/feature-analytics.svg" alt="Analytics icon" />
+            <h3>Analytics & Insights</h3>
+            <p>Monitor runs, costs, SLAs, and adoption with rich dashboards.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <h2 id="pricing-title" class="section-title">Simple, Transparent Pricing</h2>
+        <div class="pricing-grid" role="list">
+          <article class="plan" role="listitem" aria-label="Free plan">
+            <div class="plan-head">
+              <h3 class="plan-name">Free</h3>
+              <p class="plan-price">$0<span>/mo</span></p>
+            </div>
+            <ul class="plan-features">
+              <li>3 workflows</li>
+              <li>Up to 5 users</li>
+              <li>Community support</li>
+            </ul>
+            <a class="btn btn-outline" href="#cta">Start Free</a>
+          </article>
+
+          <article class="plan highlight" role="listitem" aria-label="Professional plan">
+            <span class="ribbon" aria-hidden="true">Popular</span>
+            <div class="plan-head">
+              <h3 class="plan-name">Professional</h3>
+              <p class="plan-price">$29<span>/user/mo</span></p>
+            </div>
+            <ul class="plan-features">
+              <li>Unlimited workflows</li>
+              <li>Integrations & webhooks</li>
+              <li>Role‑based access</li>
+              <li>Email support</li>
+            </ul>
+            <a class="btn btn-primary" href="#cta">Try Professional</a>
+          </article>
+
+          <article class="plan" role="listitem" aria-label="Enterprise plan">
+            <div class="plan-head">
+              <h3 class="plan-name">Enterprise</h3>
+              <p class="plan-price">Custom</p>
+            </div>
+            <ul class="plan-features">
+              <li>SSO/SCIM & audit logs</li>
+              <li>On‑prem options</li>
+              <li>Dedicated support</li>
+              <li>Security reviews</li>
+            </ul>
+            <a class="btn btn-outline" href="#cta">Contact Sales</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <h2 id="testimonials-title" class="section-title">Loved by Modern Teams</h2>
+        <div class="testi-track" role="list" aria-label="Customer testimonials">
+          <figure class="testi-card" role="listitem">
+            <!-- <blockquote>“NovaFlow helped us cut release time by 40% without sacrificing security.”</blockquote> -->
+            <blockquote>NovaFlow helped us cut release time by 40% without sacrificing security.</blockquote>
+            <figcaption>
+              <img class="avatar" src="assets/client-1.jpg" alt="Portrait of Priya Sharma" />
+              <div><span class="name">Priya Sharma</span><span class="role">Director of Engineering, DataWorks</span>
+              </div>
+            </figcaption>
+          </figure>
+          <figure class="testi-card" role="listitem">
+            <blockquote>“Setup took hours, not weeks. Our ops team finally sleeps.”</blockquote>
+            <figcaption>
+              <img class="avatar" src="assets/client-2.jpg" alt="Portrait of Marco Alvarez" />
+              <div><span class="name">Marco Alvarez</span><span class="role">Head of SRE, CloudForge</span></div>
+            </figcaption>
+          </figure>
+          <figure class="testi-card" role="listitem">
+            <blockquote>“The analytics show exactly where to optimize our spend.”</blockquote>
+            <figcaption>
+              <img class="avatar" src="assets/client-3.jpg" alt="Portrait of Helen Wu" />
+              <div><span class="name">Helen Wu</span><span class="role">VP IT, Finexia</span></div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="cta" class="cta" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div class="cta-copy">
+          <h2 id="cta-title">Start your free 14‑day trial</h2>
+          <p>No credit card required. Cancel anytime.</p>
+        </div>
+        <form class="cta-form" action="#" method="post" aria-describedby="terms-note">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required />
+          </div>
+          <div class="form-row">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" autocomplete="organization" />
+          </div>
+          <label class="check">
+            <input type="checkbox" required aria-describedby="terms-note" />
+            <span>I agree to the Terms and Privacy Policy</span>
+          </label>
+          <p id="terms-note" class="help">We’ll email onboarding tips. Unsubscribe anytime.</p>
+          <input class="btn btn-primary btn-submit" type="submit" value="Create Account" />
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p>© 2026 TechNova Solutions</p>
+      <ul class="footer-links">
+        <li><a href="#hero">Back to top</a></li>
+        <li><a href="#pricing">Plans</a></li>
+        <li><a href="#cta">Start Trial</a></li>
+      </ul>
+    </div>
+  </footer>
+</body>
+
+</html>

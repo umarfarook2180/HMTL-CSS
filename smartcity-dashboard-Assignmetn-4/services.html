@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartCity - Services</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header role="banner">
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="transport.html">Transport</a></li>
+                    <li><a href="services.html" aria-current="page">Services</a></li>
+                    <li><a href="report-issue.html">Report Issue</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>City Services & Media</h1>
+
+        <section style="margin: 2rem 0; background: white; padding: 1.5rem; border-radius: 8px;">
+            <h2>🎙️ Latest Town Hall Recording</h2>
+            <audio controls style="width: 100%;">
+                <source src="assets/video_audio.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <section>
+            <h2>Department Directory</h2>
+            <div class="grid-3">
+                <div class="card">
+                    <img src="https://th.bing.com/th/id/R.9476afdd10013fdd8adeab6d1e3214b2?rik=7%2fDO2szz%2bo11Og&riu=http%3a%2f%2fharnett.org%2fparkrec%2fdownloads%2frental-images.jpg&ehk=M%2fWhhrzom01BZKMMS0tt3wr52VI%2bNNebUMKegSG%2f4PE%3d&risl=&pid=ImgRaw&r=0" alt="Parks Department">
+                    <h3>Parks & Rec</h3>
+                    <p>Find local parks and facility rentals.</p>
+                </div>
+                <div class="card">
+                    <img src="https://static01.nyt.com/images/2021/03/09/us/09virus-vaccine-rules/09virus-vaccine-rules-articleLarge.jpg?quality=75&auto=webp&disable=upscale" alt="Health Department">
+                    <h3>Public Health</h3>
+                    <p>Vaccination centers and health clinics.</p>
+                </div>
+                <div class="card">
+                    <img src="https://th.bing.com/th/id/OIP.itvSwmsuV8ricJlCejoijwHaFu?o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3" alt="Waste Department">
+                    <h3>Sanitation</h3>
+                    <p>Garbage collection schedules and recycling.</p>
+                </div>
+            </div>
+        </section>
+
+        <section style="margin-top: 3rem;">
+            <h2>Find Nearest Center</h2>
+            <div style="position: relative; border: 2px solid #ccc; height: 300px; background: #eee; display: flex; justify-content: center; align-items: center;">
+                <p>Interactive Map Loading...</p>
+                <button class="btn" style="position: absolute; bottom: 20px;">Find My Location</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SmartCity Council.</p>
+    </footer>
+</body>
+</html>

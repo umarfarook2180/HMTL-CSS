@@ -1,0 +1,322 @@
+/* ===== Theme variables (scoped to .site so we can toggle them) ===== */
+.site {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #121417;
+  /* dark text for light theme */
+  --muted: #6b7280;
+  --primary: #2563eb;
+  /* header/nav accent */
+  --primary-contrast: #ffffff;
+  /* header text/icons on primary */
+  --border: #e5e7eb;
+
+  /* Apply theme colors to the whole page content */
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* ===== Base ===== */
+* {
+  box-sizing: border-box
+}
+
+html {
+  scroll-behavior: smooth
+}
+
+/* Body remains structural only (no color vars here) */
+body {
+  margin: 0;
+  font: 16px/1.5 system-ui, -apple-system, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, "Helvetica Neue", Arial;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  width: auto;
+  height: auto;
+  background: var(--primary);
+  color: var(--primary-contrast);
+  padding: .5rem .75rem;
+  border-radius: .375rem;
+}
+
+/* ===== Header ===== */
+header {
+  display: flex;
+  gap: .75rem;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background: var(--primary);
+  color: var(--primary-contrast);
+}
+
+header .logo {
+  height: 36px;
+  width: auto;
+  display: block
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.25rem
+}
+
+/* ===== Nav ===== */
+nav {
+  position: sticky;
+  top: 0;
+  background: var(--card);
+  z-index: 1000;
+  border-bottom: 1px solid var(--border)
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: .5rem 1rem;
+  display: flex;
+  gap: .5rem;
+  overflow: auto
+}
+
+nav a {
+  display: block;
+  padding: .5rem .75rem;
+  border-radius: .375rem;
+  color: var(--text);
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a:focus {
+  background: var(--border)
+}
+
+/* ===== Main Sections ===== */
+main {
+  padding: 1rem
+}
+
+section {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  padding: 1rem;
+  margin: 1rem 0;
+}
+
+section h2 {
+  margin-top: 0
+}
+
+section:target {
+  outline: 3px solid var(--primary)
+}
+
+/* ===== Table ===== */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 6px
+}
+
+thead th {
+  background: var(--primary);
+  color: var(--primary-contrast);
+  text-align: left;
+  padding: .75rem;
+  border-top-left-radius: .5rem;
+  border-top-right-radius: .5rem;
+}
+
+td {
+  padding: .75rem;
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border)
+}
+
+tbody tr {
+  background: var(--card)
+}
+
+tbody tr:first-child td {
+  border-top: 1px solid var(--border)
+}
+
+tbody tr:last-child td {
+  border-bottom: 1px solid var(--border)
+}
+
+tbody tr:hover {
+  outline: 2px solid var(--primary)
+}
+
+/* ===== Team Cards ===== */
+.team-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem
+}
+
+.team-card {
+  width: 290px;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: .75rem;
+  padding: .75rem;
+}
+
+.team-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: .5rem
+}
+
+.team-card h3 {
+  margin: .5rem 0 .25rem
+}
+
+.team-card p {
+  margin: 0;
+  color: var(--muted)
+}
+
+/* ===== Forms ===== */
+form {
+  display: grid;
+  gap: 1rem;
+  max-width: 520px
+}
+
+.form-row {
+  display: flex;
+  flex-direction: column;
+  gap: .375rem
+}
+
+input,
+select,
+button {
+  padding: .6rem .75rem;
+  border: 1px solid var(--border);
+  border-radius: .5rem;
+  background: transparent;
+  color: var(--text);
+}
+
+input:focus,
+select:focus,
+button:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px
+}
+
+button {
+  background: var(--primary);
+  color: var(--primary-contrast);
+  border-color: var(--primary);
+  cursor: pointer
+}
+
+.help {
+  color: var(--muted);
+  font-size: .9rem;
+  margin-top: -.5rem
+}
+
+.checkbox {
+  display: flex;
+  gap: .5rem;
+  align-items: center
+}
+
+/* ===== Responsive ===== */
+@media (max-width:600px) {
+  nav ul {
+    flex-direction: column;
+    align-items: flex-start
+  }
+
+  .team-card {
+    width: 100%
+  }
+}
+
+@media (min-width:600px) and (max-width:1024px) {
+  .team-card {
+    width: calc(50% - .5rem)
+  }
+}
+
+/* ===== Theme Toggle (CSS-only, static button in header) ===== */
+/* Hidden checkbox holds theme state */
+.theme-toggle {
+  position: absolute;
+  left: -9999px
+}
+
+/* Flip variables to dark when checked */
+.theme-toggle:checked~.site {
+  --bg: #0b0d11;
+  --card: #12161c;
+  --text: #e6e9ef;
+  /* <- light text in dark theme */
+  --muted: #9aa3b2;
+  --primary: #1e3a8a;
+  /* darker header/nav for better contrast */
+  --primary-contrast: #ffffff;
+  /* keep header/button text/icons white */
+  --border: #232a35;
+}
+
+/* The static-looking button inside header */
+.toggle-button {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  padding: .45rem .75rem;
+  border-radius: .5rem;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  user-select: none;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.toggle-button:hover,
+.toggle-button:focus {
+  outline: 2px solid var(--primary-contrast);
+  outline-offset: 2px;
+}
+
+.toggle-button .toggle-text {
+  font-size: .9rem;
+  color: var(--muted)
+}
+
+/* Show only the relevant icon per theme */
+.theme-toggle:not(:checked)~.site header .icon-moon {
+  display: none;
+}
+
+/* Light: show sun */
+.theme-toggle:checked~.site header .icon-sun {
+  display: none;
+}
+
+/* Dark : show moon */

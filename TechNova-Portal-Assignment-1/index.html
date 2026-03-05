@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TechNova Internal Knowledge Portal for onboarding employees" />
+  <title>TechNova Internal Knowledge Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="light">
+  <!-- Keep the checkbox at the very top of body so sibling selector can see .site -->
+  <input type="checkbox" id="theme-toggle" class="theme-toggle" aria-label="Toggle light or dark theme" />
+
+  <!-- Wrap all page content so theme variables can be flipped -->
+  <div class="site">
+    <header>
+      <img src="images/company-logo.png" alt="TechNova logo" class="logo" />
+      <h1>TechNova Internal Knowledge Portal</h1>
+      
+      <!-- Static-looking button placed inside header -->
+      <label for="theme-toggle" class="toggle-button" aria-hidden="true" title="Toggle theme">
+        <span class="icon-sun" aria-hidden="true">☀️</span>
+        <span class="icon-moon" aria-hidden="true">🌙</span>
+        <span class="toggle-text">Theme</span>
+      </label>
+    </header>
+
+
+    <nav role="navigation" aria-label="Primary">
+      <ul>
+        <li><a href="#introduction">Introduction</a></li>
+        <li><a href="#resources">Resources</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#multimedia">Multimedia</a></li>
+        <li><a href="#newsletter">Newsletter</a></li>
+      </ul>
+    </nav>
+
+    <main id="main">
+      <!-- Introduction -->
+      <section id="introduction">
+        <article>
+          <h2>About TechNova</h2>
+          <p>TechNova Solutions is a global IT consulting company empowering clients with modern engineering practices
+            across cloud, data, and AI.</p>
+
+          <h3>Office Locations</h3>
+          <ul>
+            <li>Seattle, USA</li>
+            <li>Berlin, Germany</li>
+            <li>Bengaluru, India</li>
+          </ul>
+
+          <h3>Onboarding Steps</h3>
+          <ol>
+            <li>Get access to internal tools</li>
+            <li>Complete mandatory trainings</li>
+            <li>Meet your onboarding buddy</li>
+            <li>Start your first project</li>
+          </ol>
+
+          <figure>
+            <img src="images/company-building.jpg" alt="TechNova headquarters office building" height="500px"  width="1200px"/>
+            <figcaption>TechNova HQ Campus</figcaption>
+          </figure>
+        </article>
+
+        <aside aria-label="Tips">
+          <h3>Quick Tip</h3>
+          <p>Bookmark this page and use the top navigation to jump between sections.</p>
+        </aside>
+      </section>
+
+      <!-- Resources table -->
+      <section id="resources">
+        <h2>Internal Tools &amp; Documentation</h2>
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Tool Name</th>
+              <th scope="col">Description</th>
+              <th scope="col">Owner/Team</th>
+              <th scope="col">Link</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>NovaDesk</td>
+              <td>Employee ticketing and support</td>
+              <td>IT Support</td>
+              <td><a href="#" aria-label="Open NovaDesk (placeholder)">Open</a></td>
+            </tr>
+            <tr>
+              <td>ProjectHub</td>
+              <td>Project &amp; task management</td>
+              <td>PMO Team</td>
+              <td><a href="#" aria-label="Open ProjectHub (placeholder)">Open</a></td>
+            </tr>
+            <tr>
+              <td>InsightDocs</td>
+              <td>Internal documents repository</td>
+              <td>Documentation Team</td>
+              <td><a href="#" aria-label="Open InsightDocs (placeholder)">Open</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Team -->
+      <section id="team">
+        <h2>Meet the Core Team</h2>
+        <div class="team-container">
+          <figure class="team-card">
+            <img src="images/member1.jpg" alt="Portrait of John Carter" />
+            <figcaption>
+              <h3>John Carter</h3>
+              <p>Engineering Lead • Loves AI &amp; coffee</p>
+            </figcaption>
+          </figure>
+          <figure class="team-card">
+            <img src="images/member2.jpg" alt="Portrait of Sarah Lee" />
+            <figcaption>
+              <h3>Sarah Lee</h3>
+              <p>UX Designer • Sketching enthusiast</p>
+            </figcaption>
+          </figure>
+          <figure class="team-card">
+            <img src="images/member3.jpg" alt="Portrait of Raj Mehta" />
+            <figcaption>
+              <h3>Raj Mehta</h3>
+              <p>Cloud Architect • DevOps runner</p>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- Multimedia -->
+      <section id="multimedia">
+        <h2>Welcome Multimedia</h2>
+
+        <h3>Introductory Video</h3>
+        <video width="560" controls poster="images/video-poster.jpg">
+          <source src="https://download.blender.org/durian/trailer/sintel_trailer-480p.mp4" type="video/mp4" />
+          <track kind="captions" label="English" srclang="en" src="media/intro-video.vtt" />
+          Your browser does not support the video tag.
+        </video>
+
+        <h3>Welcome Podcast</h3>
+        <audio controls>
+          <source src="media/intro-audio.wav" type="audio/wav" />
+          Your browser does not support the audio element.
+        </audio>
+
+        <p class="transcript"><strong>Transcript:</strong> Welcome to TechNova! In this short introduction we share our
+          culture, values, and how to get started in your first week.</p>
+      </section>
+
+      <!-- Newsletter form -->
+      <section id="newsletter">
+        <h2>Newsletter Signup</h2>
+        <form aria-label="Newsletter signup" action="#" method="post">
+          <div class="form-row">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required />
+          </div>
+          <div class="form-row">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@technova.com" required />
+          </div>
+          <div class="form-row">
+            <label for="dept">Department</label>
+            <select id="dept" name="dept" required aria-describedby="dept-help">
+              <option value="" disabled selected>Select your department</option>
+              <option>Engineering</option>
+              <option>UX/UI</option>
+              <option>Operations</option>
+              <option>HR</option>
+            </select>
+            <p id="dept-help" class="help">Used only to tailor onboarding content.</p>
+          </div>
+          <div class="form-row checkbox">
+            <input type="checkbox" id="agree" name="agree" required aria-describedby="agree-help" />
+            <label for="agree">I agree to receive TechNova newsletters</label>
+          </div>
+          <p id="agree-help" class="help">We send one email per month. Unsubscribe anytime.</p>
+          <button type="submit">Subscribe</button>
+        </form>
+      </section>
+    </main>
+
+    <footer role="contentinfo">
+      <p>© 2026 TechNova Solutions</p>
+    </footer>
+  </div>
+</body>
+
+</html>

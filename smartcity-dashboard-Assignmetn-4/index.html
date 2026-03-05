@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartCity - Home</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header role="banner">
+        <div class="container">
+            <nav role="navigation">
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="transport.html">Transport</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="report-issue.html">Report Issue</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="ticker-wrap" role="alert">
+        <div class="ticker-content">
+            ALERT: Main Street closed due to maintenance until 5 PM. | Weather Warning: Heavy rain expected tonight.
+        </div>
+    </div>
+
+    <main>
+        <section class="hero"
+            style="background: url('assets/images/city-hero.png') center/cover; padding: 100px 0; text-align: center; color: white;">
+            <div class="container">
+                <h1>Welcome to SmartCity</h1>
+                <p>Connecting citizens to services, instantly.</p>
+                <a href="services.html" class="btn">Explore Services</a>
+            </div>
+        </section>
+
+        <section class="container">
+            <h2 style="margin-top: 2rem;">Quick Actions</h2>
+            <div class="grid-3">
+                <article class="card">
+                    <h3>🚌 Public Transport</h3>
+                    <p>Check bus and train schedules in real-time.</p>
+                    <a href="transport.html" class="btn">View Timetable</a>
+                </article>
+                <article class="card">
+                    <h3>⚠️ Report an Issue</h3>
+                    <p>Found a pothole or broken light? Let us know.</p>
+                    <a href="report-issue.html" class="btn">File Report</a>
+                </article>
+                <article class="card">
+                    <h3>🏛️ City Services</h3>
+                    <p>Access waste management, parks, and health data.</p>
+                    <a href="services.html" class="btn">Go to Services</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="container" style="margin-top: 3rem;">
+            <h2>Mayor's Weekly Update</h2>
+            <video controls width="100%" poster="assets/images/mayor-poster.png">
+                <source src="assets/video.mp4" type="video/mp4">
+                <track kind="captions" src="captions_en.vtt" srclang="en" label="English">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SmartCity Council. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

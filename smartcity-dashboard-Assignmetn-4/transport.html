@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartCity - Transport</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header role="banner">
+        <div class="container">
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="transport.html" aria-current="page">Transport</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="report-issue.html">Report Issue</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1>Public Transport Information</h1>
+
+        <section class="legend" style="margin: 1rem 0;">
+            <h3>Route Legend:</h3>
+            <span style="color: blue; font-weight: bold;">● Local Route</span> | 
+            <span style="color: red; font-weight: bold;">● Express Route</span>
+        </section>
+
+        <div style="overflow-x:auto;"> <table>
+                <caption>City Bus Schedule - Weekdays</caption>
+                <thead>
+                    <tr>
+                        <th>Route</th>
+                        <th>Type</th>
+                        <th>Destination</th>
+                        <th>Next Departure</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="route-local">
+                        <td>101</td>
+                        <td>Local</td>
+                        <td>Downtown</td>
+                        <td>10:05 AM</td>
+                    </tr>
+                    <tr class="route-express">
+                        <td>X50</td>
+                        <td>Express</td>
+                        <td>Airport</td>
+                        <td>10:15 AM</td>
+                    </tr>
+                    <tr class="route-local">
+                        <td>102</td>
+                        <td>Local</td>
+                        <td>North Hills</td>
+                        <td>10:30 AM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <aside style="background: #eef; padding: 1rem; margin-top: 2rem; border-radius: 8px; text-align: center;">
+            <h3>⛅ Local Weather</h3>
+            <p><strong>22°C</strong> - Partly Cloudy</p>
+        </aside>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 SmartCity Council.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,281 @@
+/* --- CSS VARIABLES & THEME --- */
+:root {
+  --primary-color: #2c3e50;
+  --secondary-color: #3498db;
+  --accent-color: #e74c3c;
+  --bg-light: #f4f7f6;
+  --text-dark: #333;
+  --white: #ffffff;
+  --font-main: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  --spacing-md: 1.5rem;
+  --border-radius: 8px;
+}
+
+/* --- BONUS: PAGE LOAD ANIMATION --- */
+/* Apply this class to the <main> tag in every HTML file if you want the specific effect, 
+   or we can target 'main' directly here */
+
+main {
+  animation: fadeInPage 0.8s ease-in-out;
+}
+
+@keyframes fadeInPage {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* --- RESET & ACCESSIBILITY --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* Visible Focus for Accessibility */
+:focus {
+  outline: 3px solid var(--secondary-color);
+  outline-offset: 2px;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* --- LAYOUT UTILITIES --- */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+}
+
+/* --- HEADER & NAVIGATION --- */
+header {
+  background-color: var(--primary-color);
+  color: var(--white);
+  padding: 1rem 0;
+  position: sticky;
+  /* Requirement: Sticky Nav */
+  top: 0;
+  z-index: 1000;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 2rem;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--secondary-color);
+}
+
+/* --- FOOTER --- */
+footer {
+  background-color: var(--primary-color);
+  color: var(--white);
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 2rem;
+}
+
+/* --- ANIMATIONS (Ticker) --- */
+.ticker-wrap {
+  background: var(--accent-color);
+  color: white;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 10px 0;
+}
+
+.ticker-content {
+  display: inline-block;
+  animation: ticker 15s linear infinite;
+  padding-left: 100%;
+}
+
+@keyframes ticker {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+
+  100% {
+    transform: translate3d(-100%, 0, 0);
+  }
+}
+
+/* --- RESPONSIVE GRIDS --- */
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-md);
+}
+
+/* --- CARDS --- */
+.card {
+  background: var(--white);
+  padding: var(--spacing-md);
+  border-radius: var(--border-radius);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* --- BUTTONS --- */
+.btn {
+  display: inline-block;
+  background: var(--secondary-color);
+  color: white;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  border-radius: var(--border-radius);
+  margin-top: 1rem;
+  border: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #2980b9;
+}
+
+/* --- FORMS --- */
+form {
+  background: var(--white);
+  padding: 2rem;
+  border-radius: var(--border-radius);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* Form Validation Styling */
+input:valid {
+  border-left: 5px solid green;
+}
+
+input:invalid:focus {
+  border-left: 5px solid red;
+}
+
+/* --- TABLES (Transport) --- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+th {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+/* Route Colors */
+.route-express {
+  border-left: 5px solid red;
+}
+
+.route-local {
+  border-left: 5px solid blue;
+}
+
+/* --- BONUS: PRINT STYLESHEET --- */
+@media print {
+
+  /* Hide non-essential elements for printing */
+  header,
+  footer,
+  .hero,
+  .ticker-wrap,
+  video,
+  audio,
+  .btn {
+    display: none !important;
+  }
+
+  /* Ensure text is black on white */
+  body {
+    background: white;
+    color: black;
+    font-size: 12pt;
+  }
+
+  /* Expand the container to full width */
+  .container {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Make links visible */
+  a {
+    text-decoration: underline;
+    color: black;
+  }
+
+  /* Show full URL after links (useful for printed paper) */
+  a::after {
+    content: " (" attr(href) ")";
+    font-size: 0.8em;
+  }
+
+  /* Ensure tables print cleanly */
+  table,
+  th,
+  td {
+    border: 1px solid black;
+  }
+}
